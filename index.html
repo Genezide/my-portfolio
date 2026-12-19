@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body id="home">
+
+    <header>
+        <nav>
+            <h2>MyPortfolio<span>.</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME SECTION -->
+        <section class="hero">
+
+            <div class="hero-image">
+                <img src="my-picture.jpg" alt="My Profile Picture">
+            </div>
+
+            <div class="hero-content">
+                <p class="greeting">WELCOME TO MY PORTFOLIO</p>
+
+                <h1>Hello, I'm <span>Genezide Lark R. Esguerra</span></h1>
+
+                <h3>2nd Year College Student</h3>
+
+                <p>
+                    I'm someone who enjoys gaming, exploring different interests,
+                    and learning new things. This portfolio is a space where I
+                    share a little about myself, my experiences, and the projects
+                    and activities I've worked on.
+                </p>
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <p class="description">
+                Hello! My name is Genezide Lark R. Esguerra.
+                I am a second-year college student with an interest
+                in technology and web development. I enjoy learning
+                new concepts, exploring different technologies, and
+                developing my programming skills. Through my academic
+                experiences and projects, I aim to expand my knowledge,
+                improve my abilities, and continue growing as a student
+                and aspiring IT professional.
+            </p>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>HTML</h3>
+                    <p>
+                        Creating well-structured web pages using
+                        HTML elements and semantic tags.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>CSS</h3>
+                    <p>
+                        Styling web pages by applying layouts,
+                        colors, typography, and responsive design.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>JavaScript</h3>
+                    <p>
+                        Developing interactive website features
+                        and adding functionality to web pages.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>DocuTrack</h3>
+                    <p>
+                        A document tracking system concept designed
+                        to organize, monitor, and manage document
+                        records and their progress.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        A personal website showcasing my profile,
+                        interests, experiences, and projects.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS SECTION -->
+        <section id="achievements">
+            <h2>Achievements</h2>
+
+            <div class="achievement">
+                <h3>Web Development</h3>
+                <p>
+                    I created a simple webpage using HTML, CSS,
+                    and JavaScript during my SHS years.
+                </p>
+            </div>
+
+            <div class="achievement">
+                <h3>Programming Activities</h3>
+                <p>
+                    Created various activities using HTML, CSS,
+                    and JavaScript, such as interactive quiz forms,
+                    student grade calculators, and more.
+                </p>
+            </div>
+
+            <div class="achievement">
+                <h3>Personal Growth</h3>
+                <p>
+                    Continuously learning and improving my
+                    knowledge and skills through academic
+                    activities and personal experiences.
+                </p>
+            </div>
+        </section>
+
+
+
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <div class="contact-info">
+                <p>
+                    Facebook:
+                    <a href="https://www.facebook.com/share/1A4pi6s78W/" target="_blank">
+                        Genezide Lark Esguerra
+                    </a>
+                </p>
+
+                <p>
+                    Instagram:
+                    <a href="https://www.instagram.com/gnz_lrk?dmpr=Nm0ydzdvZjZlOGw3" target="_blank">
+                        @gnz_lrk
+                    </a>
+                </p>
+
+                <p>Location: Philippines</p>
+
+                <p>
+                    Email:
+                    <a href="mailto:genezideesguerra@gmail.com">
+                        genezideesguerra@gmail.com
+                    </a>
+                </p>
+            </div>
+
+            <form id="contact-form">
+                <div>
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                </div>
+
+                <div>
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div>
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here..."
+                        required></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Genezide Lark R. Esguerra. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
